@@ -1,0 +1,6 @@
+{
+  "name": "Scacchi RL Lab",
+  "description": "Laboratorio interattivo di Reinforcement Learning per gli scacchi con Q-Learning, Policy/Value, Replay Buffer e guida passo-passo per app nativa Windows in Python, PyTorch e PySide6.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

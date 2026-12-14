@@ -1,0 +1,10 @@
+{
+  "appId": "com.scacchirl.offline",
+  "appName": "Scacchi RL Lab",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#0B111E"
+  }
+}
